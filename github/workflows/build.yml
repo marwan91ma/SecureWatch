@@ -30,9 +30,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install flet requests
 
-      - name: Build APK
+      - name: Build APK with Pip Modules
         run: |
-          flet build apk
+          flet build apk --pip-modules requests
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
